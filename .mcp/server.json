@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/shiqu",
+  "description": "Agent project memory bank MCP server: two-level project/file store, realpath protection against symlink escape and traversal. Pure stdlib, single file, zero dependencies.",
+  "title": "shiqu 石渠",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/shiqu",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "shiqu",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/shiqu",
+    "source": "github"
+  }
+}
