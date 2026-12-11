@@ -71,3 +71,9 @@ TypeScript + MCP SDK + fs-extra，分层约 1415 行。本算子的取舍：
 ## License
 
 MIT © tanbopiao
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
