@@ -3,13 +3,13 @@
   "name": "io.github.tanbopiao/shiqu",
   "description": "Agent project memory bank MCP server with realpath traversal protection. Pure stdlib, zero deps.",
   "title": "shiqu 石渠",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/shiqu",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "shiqu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }
