@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "shiqu"
-version = "0.1.0"
+version = "0.1.1"
 description = "shiqu 石渠 — agent project memory bank MCP server with realpath path-traversal protection. Pure stdlib, single file, zero dependencies."
 readme = "README.md"
 requires-python = ">=3.8"
