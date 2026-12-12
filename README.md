@@ -7,6 +7,7 @@
 > 铭文：**藏之名山，传之其人**。出自司马迁《报任安书》。
 > 石渠阁为汉代皇家藏书之所，对应「项目记忆库」：把项目的文档、决策、笔记藏进一个目录，随取随用。
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 一个纯标准库、单文件、零第三方依赖的 MCP server：把任意目录变成智能体的项目记忆库，
 按「项目 / 文件」两级结构读写 `.md` / `.txt` / `.json` 记忆文件。
 
@@ -80,3 +81,15 @@ MIT © tanbopiao
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is shiqu?**
+石渠 shiqu —— 智能体项目记忆库 MCP server (shiqu) — 一个纯标准库、单文件、零第三方依赖的 MCP server：把任意目录变成智能体的项目记忆库， 按「项目 / 文件」两级结构读写 .md / .txt / .json 记忆文件。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
