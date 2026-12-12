@@ -1,4 +1,7 @@
 <!-- mcp-name: io.github.tanbopiao/shiqu -->
+
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/shiqu)
+
 # 石渠 shiqu —— 智能体项目记忆库 MCP server
 
 > 铭文：**藏之名山，传之其人**。出自司马迁《报任安书》。
